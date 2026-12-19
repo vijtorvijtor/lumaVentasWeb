@@ -1,0 +1,14 @@
+# Archivos de credenciales y entorno (NUNCA subir a GitHub)
+.env
+.env.ftp
+configuracion/credenciales_locales.php
+
+# Archivos subidos por usuarios
+subidas/recetas/*
+subidas/comprobantes/*
+!subidas/recetas/.gitkeep
+!subidas/comprobantes/.gitkeep
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
